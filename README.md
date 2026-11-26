@@ -113,3 +113,7 @@ cp pi-slack/slack.ts ~/.pi/agent/extensions/slack.ts   # Windows 同理，目录
 ## License
 
 [MIT](LICENSE)
+
+---
+
+*作者：[Bohea](https://boheastill.com/zh/?r=gh-pi-slack)*
